@@ -1,4 +1,6 @@
 ﻿#include <iostream>
+#include <cstdlib>
+#include <time.h>
 using namespace std;
 
 int main()
@@ -102,17 +104,97 @@ int main()
     cout <<"\n"<<liczba;
     */
     //Zad 11
-    int a, b;
-    cout << "Podaj liczbe a: " << endl;
-    cin >> a;
-    cout << "Podaj liczbe b: " << endl;
-    cin >> b;
-    if (a < b) {
-        for (int i = a; i < b; i++) {
+    //int a, b;
+    //cout << "Podaj liczbe a: " << endl;
+    //cin >> a;
+    //cout << "Podaj liczbe b: " << endl;
+    //cin >> b;
+    //if (a < b) {
+    //    for (int i = a; i < b; i++) {
+    //        if (i % 3 == 0) {
+    //            cout << i << ", ";
+    //        }
+    //    }
+    //}
+    //else if (a > b) {
+    //    for (int i = b; i < a; i++) {
+    //        if (i % 3 == 0) {
+    //            cout << i << ", ";
+    //        }
+    //    }
+    //}
 
-        }
+    //Zad 12
+    //int n, a;
+    //float suma = 0;
+    //float srednia = 0;
+    //cout << "Ile liczb chcesz podać?\n";
+    //cin >> n;
+    //for (int i = 0; i < n; i++) {
+    //    cout << "Podaj liczbę: \n";
+    //    cin >> a;
+    //    suma += a;
+    //    srednia = suma / n;
+    //}
+    //cout <<"Średnia arytmetyczna to: "<< srednia<<endl;
+
+    //13
+       /* for (int i = 100; i >=0; i--) {
+            cout << i << " ,";
+        }*/
+
+    //14
+//int a, b, c;
+//cout << "Podaj 3 liczby\n";
+//cin >> a;
+//cin >> b;
+//cin >> c;
+//if (a < b || a < c) {
+//    cout << "Liczba " << a << " jest najmniejsza";
+//}
+//else if (b < a || b < c) {
+//    cout << "Liczba " << b << " jest najmniejsza";
+//}
+//else if (c < a || c < b) {
+//    cout << "Liczba " << c << " jest najmniejsza";
+//}
+
+
+//15
+//int n, m;
+//cout << "Podaj ile liczb trzeba wylosować\n";
+//cin >> n;
+//cout << "Podaj ostatnią liczbę przedziału [0,?]\n";
+//cin >> m;
+//int wylosowana;
+//srand(time(NULL));
+//for(int j = 0; j<n; j++){
+//for (int i = 0; i <= m; i++) {
+//    wylosowana = (rand() % m) + 0;
+//}
+//cout << wylosowana<<", ";
+//}
+
+
+//16
+int szczesliwyNumerek;
+cout << "Podaj szczesliwy numerek [1,10]\n";
+cin >> szczesliwyNumerek;
+int losowaLiczba;
+int liczbaWystapien = 0;
+srand(time(NULL));
+for (int i = 0; i < 10; i++) {
+    losowaLiczba = (rand() % 10) + 1;
+    if (losowaLiczba == szczesliwyNumerek) {
+        liczbaWystapien += 1;
     }
+}
+cout << "Szczesliwy numerek wystaplł " << liczbaWystapien << " razy\n";
+
+
 
     return 0;
+
+
 }
 
